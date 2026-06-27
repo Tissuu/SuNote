@@ -2,7 +2,7 @@
 title: Day8  一個人可以走得很快，一群人可以走得很遠
 date: 2026-05-26
 excerpt: TDD 測試驅動開發
-image: /images/image16.png
+image: /images/imgDay8.webp
 tags: [jest, 3A原則, TDD, jest]
 ---
 最近專案差不多要開始了，一群人浩浩蕩蕩地到處亂跑，一下打羽球、一下匹克球、一下棒球

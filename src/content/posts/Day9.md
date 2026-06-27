@@ -2,7 +2,7 @@
 title: Day9 屠龍者終有一天要屠龍
 date: 2026-05-27
 excerpt: 終於初次見面的Vue.js 
-image: /images/image6.jpg
+image: /images/imgDay9.webp
 tags: [Vue.js, ref, directives, v-if, v-for, v-on, v-bind, v-model]
 ---
 最近越來越覺得時間不太夠用，不知道班上的其他人是不是也有一樣的感覺。

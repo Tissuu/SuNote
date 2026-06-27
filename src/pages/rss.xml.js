@@ -1,5 +1,6 @@
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
+import { siteMetadata } from '../config/site.js';
 
 export async function GET(context) {
   const posts = await getCollection('posts');
@@ -10,8 +11,8 @@ export async function GET(context) {
   );
   
   return rss({
-    title: 'Brook Blog',
-    description: 'A minimalist blog template focusing on clean typography and distraction-free reading experience',
+    title: siteMetadata.name,
+    description: siteMetadata.description,
     site: context.site,
     items: sortedPosts.map((post) => ({
       title: post.data.title,
@@ -19,6 +20,6 @@ export async function GET(context) {
       description: post.data.excerpt,
       link: `/posts/${post.id}/`,
     })),
-    customData: `<language>en-us</language>`,
+    customData: `<language>${siteMetadata.language}</language>`,
   });
 }

@@ -2,7 +2,7 @@
 title: Day7 I will be back
 date: 2023-08-16
 excerpt: AI概論及實作
-image: /images/Day7.jpg
+image: /images/imgDay7.webp
 tags: [Language Model, Artificial Intelligence, AI agent, token, n8n  ]
 ---
 

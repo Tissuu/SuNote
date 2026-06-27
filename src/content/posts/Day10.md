@@ -2,7 +2,7 @@
 title: Day10 看了兩天的vue, JS 還看得下去嗎?
 date: 2026-05-30
 excerpt: 題目練習基本語法
-image: /images/day10-heat-js-diary.png
+image: /images/imgDay10.webp
 tags: [filter(), String(), map(), Array.from(), join(" "), find()]
 ---
 

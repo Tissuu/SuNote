@@ -2,7 +2,7 @@
 title: Day3 今天是520 Git就是我的情人
 date: 2026-05-20
 excerpt: Git 關於多人協作、版本控制與常用指令
-image: /images/image7.png
+image: /images/imgDay3.webp
 tags: [git reset, git reflog, git merge, git rebase]
 ---
   話說今天是520，單身的我也沒和人有過情人節的回憶，趁這個機會了解一下情人節的由來與意義。  

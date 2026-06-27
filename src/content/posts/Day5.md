@@ -2,7 +2,7 @@
 title: Day5 台灣就是交通地獄
 date: 2026-05-22
 excerpt:  GitHub關於多人協作、版本控制與常用指令
-image: /images/image5.png
+image: /images/imgDay5.webp
 tags: [git clone, git fetch, git pull]
 ---
 感覺前幾天已經喝了不少雞湯，差不多也該飽了。今天就輕鬆一點，來閒話家常一下。  

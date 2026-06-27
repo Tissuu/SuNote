@@ -2,7 +2,7 @@
 title: Day4 排球是永遠向上看的運動 工程師則是永遠向前看
 date: 2026-05-21
 excerpt: 善用filter解題與問題拆解
-image: /images/image15.png
+image: /images/imgDay4.webp
 tags: [String(), Array(), Number(), join(""), map(),sort(), ]
 ---
 某科技公司又傳出裁員的消息，這不免讓人心中又多了一層焦慮。這個時代彷彿總是在殘酷地提醒我們：「你現在擁有的，隨時都有可能失去。」

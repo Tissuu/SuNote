@@ -2,11 +2,12 @@ import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { siteMetadata } from './src/config/site.js';
 
 // https://astro.build/config
 export default defineConfig({
   output: 'static', // Explicitly specify static output (which is also the default)
-  site: 'https://brook2-astro-blog.vercel.app',
+  site: siteMetadata.url,
   // Enable built-in image optimization with specific settings
   image: {
     service: {

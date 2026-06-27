@@ -2,7 +2,7 @@
 title: Day6 有時候傻傻地上班反而是逃避生活的一種方式
 date: 2026-05-23
 excerpt: 題目做不完 
-image: /images/image13.png
+image: /images/imgDay6.webp
 tags: [split(), indexOf(), Math.max(), reduce(), map(), Array.from()]
 ---
 

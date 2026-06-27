@@ -2,7 +2,7 @@
 title: Day12 有人說下雨是老天爺在尿尿
 date: 2026-06-10
 excerpt: 建立基本後端程式
-image: /images/Day12.jpg
+image: /images/imgDay12.webp
 tags: [ Artificial Intelligence, AI agent, token, n8n  ]
 ---
 
